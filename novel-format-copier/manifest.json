@@ -1,0 +1,9 @@
+{
+  "id": "novel-format-copier",
+  "name": "小說格式一鍵複製",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "針對小說寫作，一鍵複製首行縮排、段間空行與 U+200B 換行等純文字格式。",
+  "author": "Custom",
+  "isDesktopOnly": false
+}
