@@ -1,2 +1,5 @@
 # Jim245-Ob-CSS-
-給IC、IF夥伴ㄉ
+給想要寫文章的
+
+關於我
+https://linkgoods.com/jim245
