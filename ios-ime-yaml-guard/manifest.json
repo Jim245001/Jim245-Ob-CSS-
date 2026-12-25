@@ -1,0 +1,9 @@
+{
+	"id": "ios-ime-yaml-guard",
+	"name": "iOS IME YAML Guard",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Workaround for iOS third-party IME newline cursor offset corrupting YAML Properties in Live Preview.",
+	"author": "Custom",
+	"isDesktopOnly": false
+}
